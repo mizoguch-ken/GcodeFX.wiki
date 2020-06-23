@@ -1,9 +1,5 @@
 # EtherCAT with GcodeFX
 
-Private note
-
-※I can not test because I do not have an EtherCAT module
-
 ## <u>Make a GcodeFX-SOEM Shared Library</u>
 
 1. Install CMake 2.8.0 or later
@@ -79,3 +75,104 @@ Private note
 18. `[Menu]` -> `[Tool]` -> `[Connect]`
 19. `[Menu]` -> `[Tool]` -> `[Run]`
 
+# <u>Example</u>
+
+use **XMC4800 Relax EtherCAT Kit**
+
+web/plugins folder
+
+![plugins](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/plugins.gif)
+
+1. find_adapters
+
+![find_adapters](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/find_adapters.gif)
+
+2. slaveinfo
+
+   ![slaveinfo2](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/slaveinfo2.gif)
+
+3. input
+
+   slave 1, offset 0, mask 0x01
+
+   BUTTON1 is OFF
+
+   ![in1](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/in1.gif)
+
+   slave 1, offset 0, mask 0x01
+
+   BUTTON1 is ON
+
+![in2](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/in2.gif)
+
+slave 1, offset 1, mask 0x01
+
+BUTTON 2 is OFF
+
+![in3](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/in3.gif)
+
+slave 1, offset 0, mask 0x02
+
+BUTTON2 is OFF
+
+![in4](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/in4.gif)
+
+slave 1, offset 0, mask 0x03
+
+BUTTON1 is OFF, BUTTON2 is OFF
+
+![in5](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/in5.gif)
+
+4. output
+
+   slave 1, offset 0, mask 0x01, value 1
+
+   LED1 is ON
+
+![out1](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/out1.gif)
+
+slave 1, offset 0, mask 0x0f, value 0
+
+LED1-LED8 is OFF
+
+![out2](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/out2.gif)
+
+slave 1, offset 1, mask 0x03, value 3
+
+LED2, LED3 is ON
+
+![out3](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/out3.gif)
+
+5. ladders
+
+   register ladders
+
+   ![ladders1](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders1.gif)
+
+   open ladder
+
+   ![ladders2](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders2.gif)
+
+   create test ladder
+
+   ![ladders3](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders3.gif)
+
+   ![ladders4](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders4.gif)
+
+   ![ladders5](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders5.gif)
+
+   connect ladder
+
+   ![ladders6](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders6.gif)
+
+   run ladder
+
+   ![ladders7](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders7.gif)
+
+   BUTTON1 is OFF, LED1 is ON
+
+   ![ladders8](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders8.gif)
+
+   BUTTON1 is ON, LED1 is OFF
+
+   ![ladders9](https://raw.githubusercontent.com/wiki/mizoguch-ken/GcodeFX/images/ladders9.gif)
