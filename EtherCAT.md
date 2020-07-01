@@ -77,7 +77,7 @@
 
 # <u>Example</u>
 
-use **XMC4800 Relax EtherCAT Kit**
+use **XMC4800 Relax EtherCAT Kit** And ***EtherCAT APP SSC Slave Example***
 
 web/plugins folder
 
