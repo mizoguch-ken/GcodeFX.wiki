@@ -11,6 +11,9 @@
     - [Coordinate](Gcode-VirtualMachineSettings-Coordinate)
     - [Tool Offset](Gcode-VirtualMachineSettings-ToolOffset)
     - [Variables](Gcode-VirtualMachineSettings-Variables)
+    - [Tool Change](Gcode-VirtualMachineSettings-ToolChange)
+    - [Skip Function](Gcode-VirtualMachineSettings-SkipFunction)
+    - [Option](Gcode-VirtualMachineSettings-Option)
 
 * [EtherCat](EtherCat)
 
